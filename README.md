@@ -36,3 +36,9 @@
 - 验证方式：发送构造的 Content-Type 请求，响应头返回 `vulhub: 54289`（233*233）
 - 截图：`10-s2-045.png`
 - 修复建议：升级 Struts2 至安全版本（2.3.32 / 2.5.10.1 以上）
+
+### 5. Python 多线程端口扫描脚本
+
+- 使用 Python `socket` + `concurrent.futures` 实现多线程端口扫描
+- 支持自定义目标 IP 和端口范围，超时 1 秒
+- 代码文件：`port_scan.py`
