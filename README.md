@@ -42,3 +42,10 @@
 - 使用 Python `socket` + `concurrent.futures` 实现多线程端口扫描
 - 支持自定义目标 IP 和端口范围，超时 1 秒
 - 代码文件：`port_scan.py`
+
+### 6. Burp Suite 抓包与 SQL 注入重放
+
+- 配置 Burp Suite Proxy 监听 127.0.0.1:8081
+- 使用 Burp 内置浏览器访问 DVWA，拦截 SQL Injection 请求
+- 将请求参数 `id=1` 修改为 `id=1'+or+'1'='1`，Forward 放行后返回全部 5 个用户
+- 截图：`12-burp-intercept.png`、`13-burp-result.png`
